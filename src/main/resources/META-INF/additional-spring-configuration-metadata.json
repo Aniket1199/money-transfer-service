@@ -1,0 +1,27 @@
+{"properties": [
+  {
+    "name": "exchange.base-url",
+    "type": "java.lang.String",
+    "description": "A description for 'exchange.base-url'"
+  },
+  {
+    "name": "exchange.timeout-ms",
+    "type": "java.lang.String",
+    "description": "A description for 'exchange.timeout-ms'"
+  },
+  {
+    "name": "transfer.limits.single",
+    "type": "java.lang.String",
+    "description": "A description for 'transfer.limits.single'"
+  },
+  {
+    "name": "transfer.limits.cross-currency",
+    "type": "java.lang.String",
+    "description": "A description for 'transfer.limits.cross-currency'"
+  },
+  {
+    "name": "transfer.limits.daily",
+    "type": "java.lang.String",
+    "description": "A description for 'transfer.limits.daily'"
+  }
+]}

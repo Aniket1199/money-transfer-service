@@ -1,0 +1,28 @@
+spring:
+  application:
+    name: MoneyTransferService
+  datasource:
+    url: jdbc:h2:mem:transferdb;DB_CLOSE_DELAY=-1
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+
+exchange:
+  base-url: https://api.frankfurter.dev/v1
+  timeout-ms: 3000
+
+transfer:
+  limits:
+    single: 1000
+    daily: 2500
+    cross-currency: 500
+
+logging:
+  pattern:
+    level: "%5p [%X{traceId}]"
+
+server:
+  port: 8082
+ 
+  
